@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shoes - PreTrend</title>
+
+    <link rel="icon" type="image/x-icon" href="./images/shein logo.png">
+
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style1.css">
+    <script src="funct.js" defer></script>
+    <link rel="stylesheet" href="shoe.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="top-header">
+
+        <a href="index1.html" class="logo">
+            PreTrend
+        </a>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                placeholder="Search for products..."
+                onkeyup="searchProducts(this)"
+            >
+
+            <span class="material-icons">
+                search
+            </span>
+
+        </div>
+
+        <div class="header-icons">
+
+            <div class="icon-container">
+
+                <button onclick="toggleDropdown('profileDropdown')">
+
+                    <span class="material-icons">
+                        person
+                    </span>
+
+                </button>
+
+                <div class="dropdown" id="profileDropdown">
+
+                    <h3>My Account</h3>
+
+                    <a href="login.html">Log In</a>
+
+                    <a href="register.html">Register</a>
+
+                    <a href="orders.html">My Orders</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="icon-container">
+
+                <button onclick="toggleDropdown('cartDropdown')">
+
+                    <span class="material-icons">
+                        shopping_cart
+                    </span>
+
+                    <span class="count" id="cartCount">
+                        0
+                    </span>
+
+                </button>
+
+                <div
+                    class="dropdown cart-dropdown"
+                    id="cartDropdown">
+
+                    <h3>Your Cart</h3>
+
+                    <div id="miniCartItems"></div>
+
+                    <a
+                        href="cart.html"
+                        class="dropdown-button">
+                        View Full Cart
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="icon-container">
+
+                <button onclick="toggleDropdown('wishlistDropdown')">
+
+                    <span class="material-icons">
+                        favorite
+                    </span>
+
+                    <span class="count" id="wishlistCount">
+                        0
+                    </span>
+
+                </button>
+
+                <div class="dropdown" id="wishlistDropdown">
+
+                    <h3>Wishlist</h3>
+
+                    <p>
+                        Save your favourite items here.
+                    </p>
+
+                    <a
+                        href="wishlist.html"
+                        class="dropdown-button">
+                        View Wishlist
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="icon-container">
+
+                <button onclick="toggleDropdown('supportDropdown')">
+
+                    <span class="material-icons">
+                        support_agent
+                    </span>
+
+                </button>
+
+                <div class="dropdown" id="supportDropdown">
+
+                    <h3>Help & Support</h3>
+
+                    <a href="#">FAQ</a>
+
+                    <a href="#">Contact Us</a>
+
+                    <a href="#">Live Chat</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="icon-container">
+
+                <button onclick="toggleDropdown('languageDropdown')">
+
+                    <span class="material-icons">
+                        language
+                    </span>
+
+                </button>
+
+                <div class="dropdown" id="languageDropdown">
+
+                    <h3>Language</h3>
+
+                    <button onclick="changeLanguage('English')">
+                        English
+                    </button>
+
+                    <button onclick="changeLanguage('Nederlands')">
+                        Nederlands
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index1.html">Just For You</a>
+
+        <a href="newin.html">New In</a>
+
+        <a href="women.html">Women</a>
+
+        <a href="men.html">Men</a>
+
+        <a href="accessories.html">Accessories</a>
+
+        <a href="bags.html">Bags</a>
+
+        <a href="shoe.html">Shoes</a>
+
+    </nav>
+
+</header>
+
+
+<section class="page-banner">
+
+    <p class="small-text">
+        PRETREND COLLECTION
+    </p>
+
+    <h1>
+        Shoes
+    </h1>
+
+    <p>
+        Step into your next favourite pair.
+    </p>
+
+</section>
+
+
+<section class="products-section">
+
+    <div class="product-grid">
+
+
+        <div class="product-card"
+            data-name="Classic Shoes">
+
+            <img src="./images/shoes.jpg"
+                alt="Classic Shoes">
+
+            <div class="product-info">
+
+                <h3>
+                    Classic Shoes
+                </h3>
+
+                <p>
+                    Footwear
+                </p>
+
+                <p class="product-price">
+                    ₦35,000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button
+                        onclick="addToCart(
+                        'Classic Shoes',
+                        35000,
+                        './images/shoes.jpg'
+                        )">
+
+                        Add to Cart
+
+                    </button>
+
+                    <button
+                        class="wishlist-button"
+                        onclick="addToWishlist(
+                        'Classic Shoes',
+                        35000,
+                        './images/shoes.jpg'
+                        )">
+
+                        ♡
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card"
+            data-name="Fashion Sneakers">
+
+            <img src="./images/shoes.jpg"
+                alt="Fashion Sneakers">
+
+            <div class="product-info">
+
+                <h3>
+                    Fashion Sneakers
+                </h3>
+
+                <p>
+                    Sneakers
+                </p>
+
+                <p class="product-price">
+                    ₦40,000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button
+                        onclick="addToCart(
+                        'Fashion Sneakers',
+                        40000,
+                        './images/shoes.jpg'
+                        )">
+
+                        Add to Cart
+
+                    </button>
+
+                    <button
+                        class="wishlist-button"
+                        onclick="addToWishlist(
+                        'Fashion Sneakers',
+                        40000,
+                        './images/shoes.jpg'
+                        )">
+
+                        ♡
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card"
+            data-name="Casual Footwear">
+
+            <img src="./images/shoes.jpg"
+                alt="Casual Footwear">
+
+            <div class="product-info">
+
+                <h3>
+                    Casual Footwear
+                </h3>
+
+                <p>
+                    Casual Shoes
+                </p>
+
+                <p class="product-price">
+                    ₦28,000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button
+                        onclick="addToCart(
+                        'Casual Footwear',
+                        28000,
+                        './images/shoes.jpg'
+                        )">
+
+                        Add to Cart
+
+                    </button>
+
+                    <button
+                        class="wishlist-button"
+                        onclick="addToWishlist(
+                        'Casual Footwear',
+                        28000,
+                        './images/shoes.jpg'
+                        )">
+
+                        ♡
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="product-card"
+            data-name="Classic Sneakers">
+
+            <img src="./images/shoes.jpg"
+                alt="Classic Sneakers">
+
+            <div class="product-info">
+
+                <h3>
+                    Classic Sneakers
+                </h3>
+
+                <p>
+                    Sneakers
+                </p>
+
+                <p class="product-price">
+                    ₦45,000
+                </p>
+
+                <div class="product-buttons">
+
+                    <button
+                        onclick="addToCart(
+                        'Classic Sneakers',
+                        45000,
+                        './images/shoes.jpg'
+                        )">
+
+                        Add to Cart
+
+                    </button>
+
+                    <button
+                        class="wishlist-button"
+                        onclick="addToWishlist(
+                        'Classic Sneakers',
+                        45000,
+                        './images/shoes.jpg'
+                        )">
+
+                        ♡
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+</body>
+
+</html>

@@ -1,0 +1,1241 @@
+/* =========================================================
+   PRETREND WEBSITE
+   STYLE.CSS
+   This file controls the appearance of the website.
+   ========================================================= */
+
+
+/* =========================================================
+   1. GENERAL SETTINGS
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #171717;
+    line-height: 1.5;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   2. HEADER
+   ========================================================= */
+
+.header {
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+
+/* Top part of the header */
+
+.top-header {
+    min-height: 75px;
+    padding: 15px 5%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 35px;
+}
+
+
+/* PreTrend logo */
+
+.logo {
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+
+    white-space: nowrap;
+}
+
+
+/* Search area */
+
+.search-area {
+    position: relative;
+
+    flex: 1;
+
+    max-width: 600px;
+
+    margin: auto;
+}
+
+
+/* Search input */
+
+.search-area input {
+    width: 100%;
+    height: 42px;
+
+    padding: 0 45px 0 18px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 3px;
+}
+
+
+/* Search icon */
+
+.search-icon {
+    position: absolute;
+
+    right: 12px;
+    top: 9px;
+
+    color: #555;
+}
+
+
+/* Header icons */
+
+.header-icons {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* Icon buttons */
+
+.header-icons button {
+    position: relative;
+
+    background: none;
+    color: white;
+
+    border: none;
+
+    padding: 4px;
+}
+
+
+/* Icon hover */
+
+.header-icons button:hover {
+    opacity: 0.7;
+}
+
+
+/* Number on cart/wishlist */
+
+.count {
+    position: absolute;
+
+    top: -7px;
+    right: -8px;
+
+    background-color: white;
+    color: black;
+
+    border-radius: 50%;
+
+    min-width: 17px;
+    height: 17px;
+
+    padding: 0 3px;
+
+    font-size: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================================
+   3. NAVIGATION
+   ========================================================= */
+
+.navigation {
+    min-height: 48px;
+
+    padding: 0 5%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    border-top: 1px solid #333;
+}
+
+
+/* Navigation links */
+
+.navigation a {
+    position: relative;
+
+    padding: 14px 5px;
+
+    font-size: 14px;
+}
+
+
+/* Navigation hover */
+
+.navigation a:hover {
+    opacity: 0.7;
+}
+
+
+/* Active navigation link */
+
+.navigation a.active {
+    opacity: 0.8;
+}
+
+
+/* Line under active link */
+
+.navigation a.active::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 5px;
+    left: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background-color: white;
+}
+
+
+/* =========================================================
+   4. HERO SECTION
+   ========================================================= */
+
+.hero {
+    min-height: 570px;
+
+    padding: 70px 7%;
+
+    background-color: #f2edf5;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+
+    overflow: hidden;
+}
+
+
+/* Hero text */
+
+.hero-text {
+    max-width: 520px;
+}
+
+
+/* Small heading */
+
+.small-title {
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 10px;
+}
+
+
+/* Main hero heading */
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 82px);
+
+    line-height: 0.95;
+
+    margin-bottom: 25px;
+}
+
+
+/* Second line of heading */
+
+.hero h1 span {
+    display: block;
+
+    font-weight: normal;
+}
+
+
+/* Hero description */
+
+.hero-description {
+    max-width: 450px;
+
+    color: #555;
+
+    margin-bottom: 30px;
+}
+
+
+/* Shop button */
+
+.shop-button {
+    display: inline-block;
+
+    background-color: black;
+    color: white;
+
+    padding: 14px 28px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+
+/* Shop button hover */
+
+.shop-button:hover {
+    transform: translateY(-2px);
+
+    background-color: #333;
+}
+
+
+/* =========================================================
+   5. HERO IMAGES
+   ========================================================= */
+
+.hero-images {
+    width: 50%;
+
+    min-height: 430px;
+
+    position: relative;
+}
+
+
+/* Individual image cards */
+
+.hero-card {
+    position: absolute;
+
+    overflow: hidden;
+
+    border: 8px solid white;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Hero images */
+
+.hero-card img {
+    height: 100%;
+}
+
+
+/* First image */
+
+.hero-card-one {
+    width: 48%;
+    height: 360px;
+
+    left: 0;
+    top: 45px;
+
+    transform: rotate(-6deg);
+}
+
+
+/* Second image */
+
+.hero-card-two {
+    width: 45%;
+    height: 390px;
+
+    right: 20px;
+    top: 0;
+
+    transform: rotate(5deg);
+}
+
+
+/* Third image */
+
+.hero-card-three {
+    width: 34%;
+    height: 230px;
+
+    right: 0;
+    bottom: 0;
+
+    transform: rotate(-3deg);
+}
+
+
+/* =========================================================
+   6. FEATURES
+   ========================================================= */
+
+.features {
+    padding: 30px 7%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+    border-bottom: 1px solid #eee;
+}
+
+
+/* Individual feature */
+
+.feature {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* Feature icon */
+
+.feature .material-icons {
+    font-size: 30px;
+}
+
+
+/* Feature title */
+
+.feature h3 {
+    font-size: 15px;
+
+    margin-bottom: 3px;
+}
+
+
+/* Feature description */
+
+.feature p {
+    color: #777;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   7. GENERAL SECTION SETTINGS
+   ========================================================= */
+
+.section {
+    padding: 80px 7%;
+}
+
+
+/* Section heading */
+
+.section-heading {
+    display: flex;
+
+    align-items: end;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+
+/* Section title */
+
+.section-heading h2 {
+    font-size: 38px;
+
+    line-height: 1;
+}
+
+
+/* Section description */
+
+.section-heading > p {
+    max-width: 350px;
+
+    color: #777;
+}
+
+
+/* =========================================================
+   8. TRENDING SECTION
+   ========================================================= */
+
+.trending-grid {
+    display: grid;
+
+    grid-template-columns:
+        2fr 1fr 1fr;
+
+    gap: 18px;
+}
+
+
+/* Trending card */
+
+.trend-card {
+    max-height: 520px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background-color: #eee;
+}
+
+
+/* Large trending card */
+
+.trend-card.large {
+    max-height: 520px;
+}
+
+
+/* Trending image */
+
+.trend-card img {
+    height: 100%;
+
+    transition: transform 0.4s;
+}
+
+
+/* Zoom image when mouse enters */
+
+.trend-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* Text over image */
+
+.trend-text {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 25px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(0, 0, 0, 0.75)
+        );
+}
+
+
+/* Trending title */
+
+.trend-text h3 {
+    font-size: 23px;
+}
+
+
+/* Trending description */
+
+.trend-text p {
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   9. CATEGORY SECTION
+   ========================================================= */
+
+.categories {
+    background-color: #fafafa;
+}
+
+
+/* Category grid */
+
+.category-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 18px;
+}
+
+
+/* Category card */
+
+.category-card {
+    background-color: white;
+
+    border: 1px solid #eee;
+
+    overflow: hidden;
+
+    transition: 0.2s;
+}
+
+
+/* Category hover */
+
+.category-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Category image */
+
+.category-card img {
+    height: 230px;
+}
+
+
+/* Category bottom area */
+
+.category-card > div {
+    padding: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+}
+
+
+/* Category title */
+
+.category-card h3 {
+    font-size: 16px;
+}
+
+
+/* Explore button */
+
+.category-card button {
+    border: none;
+
+    background-color: black;
+
+    color: white;
+
+    padding: 8px 12px;
+
+    font-size: 12px;
+}
+
+
+/* Explore button hover */
+
+.category-card button:hover {
+    background-color: #444;
+}
+
+
+/* =========================================================
+   10. NEWSLETTER
+   ========================================================= */
+
+.newsletter {
+    margin: 70px 7%;
+
+    padding: 55px;
+
+    background-color: #111;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 40px;
+}
+
+
+/* Newsletter heading */
+
+.newsletter h2 {
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+
+/* Newsletter description */
+
+.newsletter p:last-child {
+    color: #ccc;
+}
+
+
+/* Newsletter form */
+
+.newsletter-form {
+    display: flex;
+
+    width: 45%;
+}
+
+
+/* Newsletter input */
+
+.newsletter-form input {
+    flex: 1;
+
+    min-width: 0;
+
+    height: 48px;
+
+    padding: 0 15px;
+
+    border: none;
+
+    outline: none;
+}
+
+
+/* Newsletter button */
+
+.newsletter-form button {
+    height: 48px;
+
+    padding: 0 22px;
+
+    border: none;
+
+    background-color: white;
+
+    color: black;
+
+    font-weight: bold;
+}
+
+
+/* Newsletter button hover */
+
+.newsletter-form button:hover {
+    background-color: #ddd;
+}
+
+
+/* =========================================================
+   11. FOOTER
+   ========================================================= */
+
+.footer {
+    background-color: #f2f2f2;
+
+    padding: 60px 7% 20px;
+}
+
+
+/* Footer top */
+
+.footer-top {
+    display: grid;
+
+    grid-template-columns:
+        1.5fr
+        repeat(3, 1fr)
+        1.2fr;
+
+    gap: 40px;
+
+    padding-bottom: 45px;
+}
+
+
+/* Footer logo */
+
+.footer-logo {
+    font-size: 30px;
+
+    font-weight: bold;
+}
+
+
+/* Footer brand text */
+
+.footer-brand p {
+    max-width: 240px;
+
+    color: #777;
+
+    margin-top: 12px;
+
+    font-size: 14px;
+}
+
+
+/* Footer columns */
+
+.footer-column {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+
+/* Footer headings */
+
+.footer-column h3,
+.footer-social h3 {
+    font-size: 14px;
+
+    margin-bottom: 8px;
+}
+
+
+/* Footer links */
+
+.footer-column a {
+    color: #666;
+
+    font-size: 13px;
+}
+
+
+/* Footer link hover */
+
+.footer-column a:hover {
+    color: black;
+}
+
+
+/* =========================================================
+   12. SOCIAL MEDIA
+   ========================================================= */
+
+.social-icons {
+    display: flex;
+
+    gap: 10px;
+}
+
+
+/* Social buttons */
+
+.social-icons button {
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid #ccc;
+
+    background-color: white;
+
+    border-radius: 50%;
+}
+
+
+/* Social button hover */
+
+.social-icons button:hover {
+    background-color: #ddd;
+}
+
+
+/* =========================================================
+   13. FOOTER BOTTOM
+   ========================================================= */
+
+.footer-bottom {
+    border-top: 1px solid #ddd;
+
+    padding-top: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #777;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   14. TABLET RESPONSIVENESS
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+
+    /* Header */
+
+    .top-header {
+        gap: 20px;
+    }
+
+
+    .logo {
+        font-size: 28px;
+    }
+
+
+    /* Navigation */
+
+    .navigation {
+        overflow-x: auto;
+
+        justify-content: flex-start;
+
+        padding-bottom: 2px;
+    }
+
+
+    .navigation a {
+        white-space: nowrap;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 55px 5%;
+    }
+
+
+    .hero-images {
+        width: 45%;
+    }
+
+
+    /* Categories */
+
+    .category-grid {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+
+    /* Footer */
+
+    .footer-top {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   15. MOBILE / SMALL TABLET
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+
+    /* Header */
+
+    .top-header {
+        flex-wrap: wrap;
+    }
+
+
+    .logo {
+        order: 1;
+    }
+
+
+    .header-icons {
+        order: 2;
+
+        margin-left: auto;
+    }
+
+
+    .search-area {
+        order: 3;
+
+        flex-basis: 100%;
+
+        max-width: none;
+    }
+
+
+    /* Navigation */
+
+    .navigation {
+        padding: 0 5%;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+
+    .hero-text {
+        max-width: 600px;
+    }
+
+
+    .hero-description {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .hero-images {
+        width: 100%;
+
+        max-width: 600px;
+
+        min-height: 400px;
+    }
+
+
+    /* Features */
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Section headings */
+
+    .section-heading {
+        align-items: start;
+
+        flex-direction: column;
+    }
+
+
+    /* Trending */
+
+    .trending-grid {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+
+    .trend-card.large {
+        grid-column: 1 / -1;
+    }
+
+
+    /* Categories */
+
+    .category-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    /* Newsletter */
+
+    .newsletter {
+        margin: 50px 5%;
+
+        padding: 35px 25px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+    .newsletter-form {
+        width: 100%;
+    }
+
+
+    /* Footer */
+
+    .footer-top {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================================
+   16. PHONE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+
+    /* Header */
+
+    .top-header {
+        padding: 12px 4%;
+    }
+
+
+    .header-icons {
+        gap: 8px;
+    }
+
+
+    .header-icons button {
+        padding: 2px;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+
+    .hero-images {
+        min-height: 330px;
+    }
+
+
+    .hero-card-one {
+        height: 270px;
+    }
+
+
+    .hero-card-two {
+        height: 300px;
+    }
+
+
+    .hero-card-three {
+        height: 180px;
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding: 55px 5%;
+    }
+
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+
+    /* Trending */
+
+    .trending-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .trend-card.large {
+        grid-column: auto;
+    }
+
+
+    /* Categories */
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .category-card img {
+        height: 280px;
+    }
+
+
+    /* Newsletter */
+
+    .newsletter-form {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    .newsletter-form button {
+        width: 100%;
+    }
+
+
+    /* Footer */
+
+    .footer {
+        padding: 45px 5% 20px;
+    }
+
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-bottom {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+}
