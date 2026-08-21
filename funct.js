@@ -471,18 +471,11 @@ function addToWishlist(
         i < wishlist.length;
         i++) {
 
-        if (
-            wishlist[i].name == name
-        ) {
+        if (wishlist[i].name == name) {
 
             wishlist.splice(i, 1);
 
             found = true;
-
-            alert(
-                name +
-                " removed from wishlist."
-            );
 
             break;
 
@@ -510,6 +503,173 @@ function addToWishlist(
 
     updateWishlistCount();
 
+    displayWishlistPage();
+
+}
+
+
+/* =========================
+   WISHLIST PAGE
+   ========================= */
+
+function displayWishlistPage() {
+
+    let area =
+        document.getElementById(
+            "wishlistItems"
+        );
+
+
+    let totalArea =
+        document.getElementById(
+            "wishlistTotal"
+        );
+
+
+    if (!area) {
+
+        return;
+
+    }
+
+
+    area.innerHTML = "";
+
+
+    if (wishlist.length == 0) {
+
+        area.innerHTML =
+            '<div class="empty-wishlist">' +
+
+            "<h2>Your wishlist is empty.</h2>" +
+
+            "<p>Save your favourite items here.</p>" +
+
+            "</div>";
+
+
+        if (totalArea) {
+
+            totalArea.textContent = 0;
+
+        }
+
+        return;
+
+    }
+
+
+    for (let i = 0;
+        i < wishlist.length;
+        i++) {
+
+        area.innerHTML +=
+
+            '<div class="wishlist-item">' +
+
+            '<img src="' +
+            wishlist[i].image +
+            '">' +
+
+            '<div class="wishlist-item-info">' +
+
+            '<h3>' +
+            wishlist[i].name +
+            '</h3>' +
+
+            '<p class="wishlist-item-price">' +
+            '₦' +
+            formatPrice(wishlist[i].price) +
+            '</p>' +
+
+            '</div>' +
+
+            '<div class="wishlist-buttons">' +
+
+            '<button class="add-cart-button" ' +
+            'onclick="addWishlistToCart(' +
+            i +
+            ')">' +
+
+            'Add to Cart' +
+
+            '</button>' +
+
+            '<button class="delete-wishlist-button" ' +
+            'onclick="removeFromWishlist(' +
+            i +
+            ')">' +
+
+            'Delete' +
+
+            '</button>' +
+
+            '</div>' +
+
+            '</div>';
+
+    }
+
+
+    if (totalArea) {
+
+        totalArea.textContent =
+            wishlist.length;
+
+    }
+
+}
+
+
+/* =========================
+   REMOVE FROM WISHLIST
+   ========================= */
+
+function removeFromWishlist(index) {
+
+    wishlist.splice(index, 1);
+
+    saveWishlist();
+
+    updateWishlistCount();
+
+    displayWishlistPage();
+
+}
+
+
+/* =========================
+   CLEAR WISHLIST
+   ========================= */
+
+function clearWishlist() {
+
+    wishlist = [];
+
+    saveWishlist();
+
+    updateWishlistCount();
+
+    displayWishlistPage();
+
+}
+
+
+/* =========================
+   ADD WISHLIST ITEM TO CART
+   ========================= */
+
+function addWishlistToCart(index) {
+
+    let item = wishlist[index];
+
+
+    addToCart(
+        item.name,
+        item.price,
+        item.image
+    );
+
 }
 
 
@@ -533,7 +693,6 @@ function updateWishlistCount() {
     }
 
 }
-
 
 /* =========================
    SEARCH
@@ -695,7 +854,7 @@ function loginUser() {
     else {
 
         window.location.href =
-            "index.html";
+            "index1.html";
 
     }
 }
@@ -748,6 +907,24 @@ function registerUser() {
 
 }
 
+function goToCheckout() {
+
+    if (cart.length === 0) {
+
+        alert("Your cart is empty. Please add some products first.");
+
+        return;
+
+    }
+
+    localStorage.setItem(
+        "checkoutItems",
+        JSON.stringify(cart)
+    );
+
+    window.location.href = "orders.html";
+
+}
 
 /* =========================
    START
@@ -764,6 +941,8 @@ document.addEventListener(
         showMiniCart();
 
         displayCartPage();
+
+        displayWishlistPage();
 
     }
 );
