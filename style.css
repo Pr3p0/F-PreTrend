@@ -56,10 +56,7 @@ button {
     background-color: black;
     color: white;
 }
-
-
 /* Top part of the header */
-
 .top-header {
     min-height: 75px;
     padding: 15px 5%;
@@ -69,8 +66,6 @@ button {
 
     gap: 35px;
 }
-
-
 /* PreTrend logo */
 
 .logo {
@@ -80,8 +75,6 @@ button {
 
     white-space: nowrap;
 }
-
-
 /* Search area */
 
 .search-area {
@@ -93,8 +86,6 @@ button {
 
     margin: auto;
 }
-
-
 /* Search input */
 
 .search-area input {
@@ -108,8 +99,6 @@ button {
 
     border-radius: 3px;
 }
-
-
 /* Search icon */
 
 .search-icon {
@@ -120,8 +109,6 @@ button {
 
     color: #555;
 }
-
-
 /* Header icons */
 
 .header-icons {
@@ -130,7 +117,6 @@ button {
 
     gap: 15px;
 }
-
 
 /* Icon buttons */
 
@@ -917,22 +903,14 @@ button {
    ========================================================= */
 
 @media (max-width: 1000px) {
-
-
     /* Header */
-
     .top-header {
         gap: 20px;
     }
-
-
     .logo {
         font-size: 28px;
     }
-
-
     /* Navigation */
-
     .navigation {
         overflow-x: auto;
 
@@ -940,35 +918,22 @@ button {
 
         padding-bottom: 2px;
     }
-
-
     .navigation a {
         white-space: nowrap;
     }
-
-
     /* Hero */
-
     .hero {
         padding: 55px 5%;
     }
-
-
     .hero-images {
         width: 45%;
     }
-
-
     /* Categories */
-
     .category-grid {
         grid-template-columns:
             repeat(3, 1fr);
     }
-
-
     /* Footer */
-
     .footer-top {
         grid-template-columns:
             repeat(3, 1fr);

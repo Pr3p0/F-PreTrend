@@ -22,7 +22,6 @@ function saveCart() {
 
 }
 
-
 /* =========================
    SAVE WISHLIST
    ========================= */
@@ -119,28 +118,19 @@ function addToCart(
     price,
     image
 ) {
-
     let found = false;
-
-
     for (let i = 0;
         i < cart.length;
         i++) {
-
         if (cart[i].name == name) {
 
             cart[i].quantity =
                 cart[i].quantity + 1;
 
             found = true;
-
         }
-
     }
-
-
     if (found == false) {
-
         let product = {
 
             name: name,
@@ -150,15 +140,9 @@ function addToCart(
             image: image,
 
             quantity: 1
-
         };
-
-
         cart.push(product);
-
     }
-
-
     saveCart();
 
     updateCartCount();
@@ -283,95 +267,223 @@ function formatPrice(price) {
 /* =========================
    CART PAGE
    ========================= */
-
 function displayCartPage() {
 
-    let area =
-        document.getElementById(
-            "fullCartItems"
-        );
+    let area = document.getElementById("fullCartItems");
 
-
-    let totalArea =
-        document.getElementById(
-            "cartTotal"
-        );
-
+    let totalArea = document.getElementById("cartTotal");
 
     if (!area) {
-
         return;
-
     }
 
-
     area.innerHTML = "";
-
 
     if (cart.length == 0) {
 
         area.innerHTML =
             '<div class="empty-cart">' +
-
-            "<h2>Your cart is empty.</h2>" +
-
-            "<p>Start shopping to add items.</p>" +
-
-            "</div>";
-
+            '<h2>Your cart is empty.</h2>' +
+            '<p>Start shopping to add items.</p>' +
+            '</div>';
 
         if (totalArea) {
-
-            totalArea.textContent =
-                "₦0";
-
+            totalArea.textContent = "₦0";
         }
 
         return;
-
     }
 
 
-    for (let i = 0;
-        i < cart.length;
-        i++) {
+    for (let i = 0; i < cart.length; i++) {
 
-        area.innerHTML +=
+        let item = cart[i];
 
-            '<div class="cart-item">' +
+        /*
+        CLOTHING ITEMS
+        These products will have size and colour options.
+        */
 
-            '<img src="' +
-            cart[i].image +
-            '">' +
+        let clothingWords = [
+            "shirt",
+            "t-shirt",
+            "tee",
+            "dress",
+            "trousers",
+            "jeans",
+            "pants",
+            "hoodie",
+            "jacket",
+            "sweater",
+            "blazer",
+            "polo",
+            "shorts",
+            "skirt",
+            "top",
+            "cardigan",
+            "tracksuit",
+            "suit",
+            "outfit",
+            "linen",
+            "denim",
+            "cargo",
+            "chinos"
+        ];
 
-            '<div>' +
+        let productName = item.name.toLowerCase();
 
-            '<h3>' +
-            cart[i].name +
-            '</h3>' +
+        let isClothing = false;
 
-            '<p>₦' +
-            formatPrice(cart[i].price) +
-            '</p>' +
+        for (let j = 0; j < clothingWords.length; j++) {
 
-            '</div>' +
+            if (productName.includes(clothingWords[j])) {
 
-            '<div>' +
+                isClothing = true;
 
-            "Quantity: " +
-            cart[i].quantity +
+                break;
+            }
+        }
 
-            "</div>" +
-            '<button class="delete-button" onclick="removeFromCart(' +
-            i +
-            ')">' +
 
-            "Delete" +
+        /*
+        SIZE AND COLOUR OPTIONS
+        */
 
-            "</button>" +
+        let optionsHTML = "";
 
-            "</div>";
 
+        if (isClothing) {
+
+            optionsHTML = `
+
+                <div class="cart-options">
+
+                    <label>
+                        Size:
+                    </label>
+
+                    <select
+                        onchange="updateCartOption(${i}, 'size', this.value)"
+                    >
+
+                        <option value="">
+                            Select Size
+                        </option>
+
+                        <option value="XS">
+                            XS
+                        </option>
+
+                        <option value="S">
+                            S
+                        </option>
+
+                        <option value="M">
+                            M
+                        </option>
+
+                        <option value="L">
+                            L
+                        </option>
+
+                        <option value="XL">
+                            XL
+                        </option>
+
+                    </select>
+
+
+                    <label>
+                        Colour:
+                    </label>
+
+                    <select
+                        onchange="updateCartOption(${i}, 'colour', this.value)"
+                    >
+
+                        <option value="">
+                            Select Colour
+                        </option>
+
+                        <option value="Black">
+                            Black
+                        </option>
+
+                        <option value="White">
+                            White
+                        </option>
+
+                        <option value="Grey">
+                            Grey
+                        </option>
+
+                        <option value="Brown">
+                            Brown
+                        </option>
+
+                        <option value="Blue">
+                            Blue
+                        </option>
+
+                        <option value="Red">
+                            Red
+                        </option>
+
+                    </select>
+
+                </div>
+
+            `;
+        }
+
+
+        /*
+        CART ITEM
+        */
+
+        area.innerHTML += `
+
+            <div class="cart-item">
+
+                <img
+                    src="${item.image}"
+                    alt="${item.name}"
+                >
+
+
+                <div class="cart-item-info">
+
+                    <h3>
+                        ${item.name}
+                    </h3>
+
+                    <p>
+                        ₦${formatPrice(item.price)}
+                    </p>
+
+                    <p>
+                        Quantity: ${item.quantity}
+                    </p>
+
+
+                    ${optionsHTML}
+
+
+                </div>
+
+
+                <button
+                    class="delete-button"
+                    onclick="removeFromCart(${i})"
+                >
+
+                    Delete
+
+                </button>
+
+            </div>
+
+        `;
     }
 
 
@@ -379,14 +491,102 @@ function displayCartPage() {
 
         totalArea.textContent =
             "₦" +
-            formatPrice(
-                getCartTotal()
-            );
+            formatPrice(getCartTotal());
 
     }
-
 }
 
+
+/*
+UPDATE SIZE / COLOUR
+*/
+
+function updateCartOption(index, option, value) {
+
+    cart[index][option] = value;
+
+    saveCart();
+}
+
+
+/*
+CHECK THAT CLOTHING HAS SIZE + COLOUR
+*/
+
+function validateCartOptions() {
+
+    for (let i = 0; i < cart.length; i++) {
+
+        let item = cart[i];
+
+        let clothingWords = [
+            "shirt",
+            "t-shirt",
+            "tee",
+            "dress",
+            "trousers",
+            "jeans",
+            "pants",
+            "hoodie",
+            "jacket",
+            "sweater",
+            "blazer",
+            "polo",
+            "shorts",
+            "skirt",
+            "top",
+            "cardigan",
+            "tracksuit",
+            "suit",
+            "outfit",
+            "linen",
+            "denim",
+            "cargo",
+            "chinos"
+        ];
+
+        let productName = item.name.toLowerCase();
+
+        let isClothing = false;
+
+        for (let j = 0; j < clothingWords.length; j++) {
+
+            if (productName.includes(clothingWords[j])) {
+
+                isClothing = true;
+
+                break;
+            }
+        }
+
+
+        if (isClothing) {
+
+            if (!item.size) {
+
+                alert(
+                    "Please select a size for " +
+                    item.name
+                );
+
+                return false;
+            }
+
+
+            if (!item.colour) {
+
+                alert(
+                    "Please select a colour for " +
+                    item.name
+                );
+
+                return false;
+            }
+        }
+    }
+
+    return true;
+}
 
 /* =========================
    CART TOTAL
@@ -703,12 +903,10 @@ function searchProducts(input) {
     let word =
         input.value.toLowerCase();
 
-
     let products =
         document.getElementsByClassName(
             "product-card"
         );
-
 
     for (let i = 0;
         i < products.length;
@@ -721,7 +919,6 @@ function searchProducts(input) {
                 )
                 .toLowerCase();
 
-
         if (
             name.indexOf(word) != -1
         ) {
@@ -733,11 +930,8 @@ function searchProducts(input) {
 
             products[i].style.display =
                 "none";
-
         }
-
     }
-
 }
 
 
@@ -911,19 +1105,27 @@ function goToCheckout() {
 
     if (cart.length === 0) {
 
-        alert("Your cart is empty. Please add some products first.");
+        alert(
+            "Your cart is empty. Please add some products first."
+        );
 
         return;
-
     }
+
+
+    if (!validateCartOptions()) {
+
+        return;
+    }
+
 
     localStorage.setItem(
         "checkoutItems",
         JSON.stringify(cart)
     );
 
-    window.location.href = "orders.html";
 
+    window.location.href = "orders.html";
 }
 
 /* =========================

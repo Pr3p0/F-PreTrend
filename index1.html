@@ -20,108 +20,60 @@
     <script src="funct.js" defer></script>
 
 </head>
-
-
 <body>
-
-
     <!-- ================= HEADER ================= -->
-
     <header>
-
         <div class="top-header">
-
-
             <!-- LOGO -->
-
             <a href="index1.html" class="logo">
-
                 PreTrend
-
             </a>
-
-
             <!-- SEARCH -->
-
             <div class="search-box">
-
                 <input type="text" placeholder="Search for products..." onkeyup="searchProducts(this)">
-
                 <span class="material-icons">
                     search
                 </span>
-
             </div>
-
-
             <!-- HEADER ICONS -->
-
             <div class="header-icons">
-
-
                 <!-- PROFILE -->
-
                 <div class="icon-container">
-
                     <button onclick="toggleDropdown('profileDropdown')">
-
                         <span class="material-icons">
                             person
                         </span>
-
                     </button>
-
-
                     <div class="dropdown" id="profileDropdown">
-
                         <h3>
                             My Account
                         </h3>
-
                         <a href="login.html">
                             Log In
                         </a>
-
                         <a href="register.html">
                             Register
                         </a>
-
                         <a href="orders.html">
                             My Orders
                         </a>
-
                     </div>
-
                 </div>
-
-
                 <!-- CART -->
-
                 <div class="icon-container">
-
                     <button onclick="toggleDropdown('cartDropdown')">
-
                         <span class="material-icons">
                             shopping_cart
                         </span>
-
                         <span class="count" id="cartCount">
-
                             0
-
                         </span>
-
                     </button>
-
-
                     <div class="dropdown cart-dropdown" id="cartDropdown">
-
                         <h3>
                             Your Cart
                         </h3>
-
                         <div id="miniCartItems"></div>
-
                         <a href="cart.html" class="dropdown-button">
 
                             View Full Cart
@@ -146,7 +98,7 @@
                         <span class="count" id="wishlistCount">
 
                             0
-
+ 
                         </span>
 
                     </button>

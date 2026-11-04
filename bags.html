@@ -230,166 +230,489 @@
 
 
 <section class="products-section">
+<div class="product-grid">
 
-    <div class="product-grid">
+<!-- PRODUCT 1 -->
+<div class="product-card" data-name="Classic Leather Handbag">
 
+    <img src="./images/Classic Leather Handbag.jpg" alt="Classic Leather Handbag">
 
-        <div class="product-card"
-            data-name="Classic Handbag">
+    <div class="product-info">
+        <h3>Classic Leather Handbag</h3>
+        <p>Handbags</p>
+        <p class="product-price">₦45,000</p>
 
-            <img src="./images/bag.jpg"
-                alt="Classic Handbag">
+        <div class="product-buttons">
+            <button onclick="addToCart('Classic Leather Handbag', 45000, './images/Classic Leather Handbag.jpg')">
+                Add to Cart
+            </button>
 
-            <div class="product-info">
-
-                <h3>
-                    Classic Handbag
-                </h3>
-
-                <p>
-                    Handbag
-                </p>
-
-                <p class="product-price">
-                    ₦32,000
-                </p>
-
-                <div class="product-buttons">
-
-                    <button onclick="addToCart(
-                    'Classic Handbag',
-                    32000,
-                    './images/bag.jpg'
-                    )">
-
-                        Add to Cart
-
-                    </button>
-
-                    <button
-                        class="wishlist-button"
-                        onclick="addToWishlist(
-                        'Classic Handbag',
-                        32000,
-                        './images/bag.jpg'
-                        )">
-
-                        ♡
-
-                    </button>
-
-                </div>
-
-            </div>
-
+            <button class="wishlist-button"
+                onclick="addToWishlist('Classic Leather Handbag', 45000, './images/Classic Leather Handbag.jpg')">
+                ♡
+            </button>
         </div>
-
-
-        <div class="product-card"
-            data-name="Everyday Bag">
-
-            <img src="./images/bag.jpg"
-                alt="Everyday Bag">
-
-            <div class="product-info">
-
-                <h3>
-                    Everyday Bag
-                </h3>
-
-                <p>
-                    Casual Bag
-                </p>
-
-                <p class="product-price">
-                    ₦25,000
-                </p>
-
-                <div class="product-buttons">
-
-                    <button onclick="addToCart(
-                    'Everyday Bag',
-                    25000,
-                    './images/bag.jpg'
-                    )">
-
-                        Add to Cart
-
-                    </button>
-
-                    <button
-                        class="wishlist-button"
-                        onclick="addToWishlist(
-                        'Everyday Bag',
-                        25000,
-                        './images/bag.jpg'
-                        )">
-
-                        ♡
-
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <div class="product-card"
-            data-name="Fashion Bag">
-
-            <img src="./images/bag.jpg"
-                alt="Fashion Bag">
-
-            <div class="product-info">
-
-                <h3>
-                    Fashion Bag
-                </h3>
-
-                <p>
-                    Fashion Bag
-                </p>
-
-                <p class="product-price">
-                    ₦29,000
-                </p>
-
-                <div class="product-buttons">
-
-                    <button onclick="addToCart(
-                    'Fashion Bag',
-                    29000,
-                    './images/bag.jpg'
-                    )">
-
-                        Add to Cart
-
-                    </button>
-
-                    <button
-                        class="wishlist-button"
-                        onclick="addToWishlist(
-                        'Fashion Bag',
-                        29000,
-                        './images/bag.jpg'
-                        )">
-
-                        ♡
-
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
     </div>
+</div>
 
-</section>
+
+<!-- PRODUCT 2 -->
+<div class="product-card" data-name="Mini Shoulder Bag">
+
+    <img src="./images/Mini Shoulder Bag.jpg" alt="Mini Shoulder Bag">
+
+    <div class="product-info">
+        <h3>Mini Shoulder Bag</h3>
+        <p>Shoulder Bags</p>
+        <p class="product-price">₦32,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Mini Shoulder Bag', 32000, './images/Mini Shoulder Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Mini Shoulder Bag', 32000, './images/Mini Shoulder Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 3 -->
+<div class="product-card" data-name="Oversized Tote Bag">
+
+    <img src="./images/Oversized Tote Bag.jpg" alt="Oversized Tote Bag">
+
+    <div class="product-info">
+        <h3>Oversized Tote Bag</h3>
+        <p>Tote Bags</p>
+        <p class="product-price">₦38,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Oversized Tote Bag', 38000, './images/Oversized Tote Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Oversized Tote Bag', 38000, './images/Oversized Tote Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 4 -->
+<div class="product-card" data-name="Quilted Crossbody Bag">
+
+    <img src="./images/Quilted Crossbody Bag.jpg" alt="Quilted Crossbody Bag">
+
+    <div class="product-info">
+        <h3>Quilted Crossbody Bag</h3>
+        <p>Crossbody Bags</p>
+        <p class="product-price">₦35,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Quilted Crossbody Bag', 35000, './images/Quilted Crossbody Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Quilted Crossbody Bag', 35000, './images/Quilted Crossbody Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 5 -->
+<div class="product-card" data-name="Structured Top Handle Bag">
+
+    <img src="./images/Structured Top Handle Bag.jpg" alt="Structured Top Handle Bag">
+
+    <div class="product-info">
+        <h3>Structured Top Handle Bag</h3>
+        <p>Handbags</p>
+        <p class="product-price">₦48,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Structured Top Handle Bag', 48000, './images/Structured Top Handle Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Structured Top Handle Bag', 48000, './images/Structured Top Handle Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 6 -->
+<div class="product-card" data-name="Canvas Shopper Bag">
+
+    <img src="./images/Canvas Shopper Bag.jpg" alt="Canvas Shopper Bag">
+
+    <div class="product-info">
+        <h3>Canvas Shopper Bag</h3>
+        <p>Shopper Bags</p>
+        <p class="product-price">₦25,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Canvas Shopper Bag', 25000, './images/Canvas Shopper Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Canvas Shopper Bag', 25000, './images/Canvas Shopper Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 7 -->
+<div class="product-card" data-name="Chain Strap Shoulder Bag">
+
+    <img src="./images/Chain Strap Shoulder Bag.jpg" alt="Chain Strap Shoulder Bag">
+
+    <div class="product-info">
+        <h3>Chain Strap Shoulder Bag</h3>
+        <p>Shoulder Bags</p>
+        <p class="product-price">₦36,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Chain Strap Shoulder Bag', 36000, './images/Chain Strap Shoulder Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Chain Strap Shoulder Bag', 36000, './images/Chain Strap Shoulder Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 8 -->
+<div class="product-card" data-name="Slouchy Hobo Bag">
+
+    <img src="./images/Slouchy Hobo Bag.jpg" alt="Slouchy Hobo Bag">
+
+    <div class="product-info">
+        <h3>Slouchy Hobo Bag</h3>
+        <p>Hobo Bags</p>
+        <p class="product-price">₦40,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Slouchy Hobo Bag', 40000, './images/Slouchy Hobo Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Slouchy Hobo Bag', 40000, './images/Slouchy Hobo Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 9 -->
+<div class="product-card" data-name="Mini Top Handle Bag">
+
+    <img src="./images/Mini Top Handle Bag.jpg" alt="Mini Top Handle Bag">
+
+    <div class="product-info">
+        <h3>Mini Top Handle Bag</h3>
+        <p>Mini Bags</p>
+        <p class="product-price">₦30,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Mini Top Handle Bag', 30000, './images/Mini Top Handle Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Mini Top Handle Bag', 30000, './images/Mini Top Handle Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 10 -->
+<div class="product-card" data-name="Woven Shoulder Bag">
+
+    <img src="./images/Woven Shoulder Bag.jpg" alt="Woven Shoulder Bag">
+
+    <div class="product-info">
+        <h3>Woven Shoulder Bag</h3>
+        <p>Shoulder Bags</p>
+        <p class="product-price">₦34,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Woven Shoulder Bag', 34000, './images/Woven Shoulder Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Woven Shoulder Bag', 34000, './images/Woven Shoulder Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 11 -->
+<div class="product-card" data-name="Vintage Leather Bag">
+
+    <img src="./images/Vintage Leather Bag.jpg" alt="Vintage Leather Bag">
+
+    <div class="product-info">
+        <h3>Vintage Leather Bag</h3>
+        <p>Leather Bags</p>
+        <p class="product-price">₦52,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Vintage Leather Bag', 52000, './images/Vintage Leather Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Vintage Leather Bag', 52000, './images/Vintage Leather Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 12 -->
+<div class="product-card" data-name="Baguette Shoulder Bag">
+
+    <img src="./images/Baguette Shoulder Bag.jpg" alt="Baguette Shoulder Bag">
+
+    <div class="product-info">
+        <h3>Baguette Shoulder Bag</h3>
+        <p>Shoulder Bags</p>
+        <p class="product-price">₦37,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Baguette Shoulder Bag', 37000, './images/Baguette Shoulder Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Baguette Shoulder Bag', 37000, './images/Baguette Shoulder Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 13 -->
+<div class="product-card" data-name="Soft Suede Tote Bag">
+
+    <img src="./images/Soft Suede Tote Bag.jpg" alt="Soft Suede Tote Bag">
+
+    <div class="product-info">
+        <h3>Soft Suede Tote Bag</h3>
+        <p>Tote Bags</p>
+        <p class="product-price">₦46,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Soft Suede Tote Bag', 46000, './images/Soft Suede Tote Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Soft Suede Tote Bag', 46000, './images/Soft Suede Tote Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 14 -->
+<div class="product-card" data-name="Chain Crossbody Bag">
+
+    <img src="./images/Chain Crossbody Bag.jpg" alt="Chain Crossbody Bag">
+
+    <div class="product-info">
+        <h3>Chain Crossbody Bag</h3>
+        <p>Crossbody Bags</p>
+        <p class="product-price">₦33,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Chain Crossbody Bag', 33000, './images/Chain Crossbody Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Chain Crossbody Bag', 33000, './images/Chain Crossbody Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 15 -->
+<div class="product-card" data-name="Everyday Backpack">
+
+    <img src="./images/Everyday Backpack.jpg" alt="Everyday Backpack">
+
+    <div class="product-info">
+        <h3>Everyday Backpack</h3>
+        <p>Backpacks</p>
+        <p class="product-price">₦42,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Everyday Backpack', 42000, './images/Everyday Backpack.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Everyday Backpack', 42000, './images/Everyday Backpack.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 16 -->
+<div class="product-card" data-name="Small Evening Clutch">
+
+    <img src="./images/Small Evening Clutch.jpg" alt="Small Evening Clutch">
+
+    <div class="product-info">
+        <h3>Small Evening Clutch</h3>
+        <p>Clutches</p>
+        <p class="product-price">₦29,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Small Evening Clutch', 29000, './images/Small Evening Clutch.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Small Evening Clutch', 29000, './images/Small Evening Clutch.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 17 -->
+<div class="product-card" data-name="Beaded Evening Bag">
+
+    <img src="./images/Beaded Evening Bag.jpg" alt="Beaded Evening Bag">
+
+    <div class="product-info">
+        <h3>Beaded Evening Bag</h3>
+        <p>Evening Bags</p>
+        <p class="product-price">₦31,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Beaded Evening Bag', 31000, './images/Beaded Evening Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Beaded Evening Bag', 31000, './images/Beaded Evening Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 18 -->
+<div class="product-card" data-name="Large Travel Duffle Bag">
+
+    <img src="./images/Large Travel Duffle Bag.jpg" alt="Large Travel Duffle Bag">
+
+    <div class="product-info">
+        <h3>Large Travel Duffle Bag</h3>
+        <p>Travel Bags</p>
+        <p class="product-price">₦55,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Large Travel Duffle Bag', 55000, './images/Large Travel Duffle Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Large Travel Duffle Bag', 55000, './images/Large Travel Duffle Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 19 -->
+<div class="product-card" data-name="Crochet Summer Bag">
+
+    <img src="./images/Crochet Summer Bag.jpg" alt="Crochet Summer Bag">
+
+    <div class="product-info">
+        <h3>Crochet Summer Bag</h3>
+        <p>Summer Bags</p>
+        <p class="product-price">₦27,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Crochet Summer Bag', 27000, './images/Crochet Summer Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Crochet Summer Bag', 27000, './images/Crochet Summer Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+
+<!-- PRODUCT 20 -->
+<div class="product-card" data-name="Minimalist Black Bag">
+
+    <img src="./images/Minimalist Black Bag.jpg" alt="Minimalist Black Bag">
+
+    <div class="product-info">
+        <h3>Minimalist Black Bag</h3>
+        <p>Handbags</p>
+        <p class="product-price">₦39,000</p>
+
+        <div class="product-buttons">
+            <button onclick="addToCart('Minimalist Black Bag', 39000, './images/Minimalist Black Bag.jpg')">
+                Add to Cart
+            </button>
+
+            <button class="wishlist-button"
+                onclick="addToWishlist('Minimalist Black Bag', 39000, './images/Minimalist Black Bag.jpg')">
+                ♡
+            </button>
+        </div>
+    </div>
+</div>
+
+</div>
+   
 
 </body>
 
